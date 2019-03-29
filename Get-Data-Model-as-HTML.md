@@ -1,1 +1,1 @@
-The `/printDomain?s=<sessionId>` GET request allows a developer to obtain data model description. The service returns a simple HTML, which contains basic data types list and description of all meta-model entities, their attributes and views defined for entities.
+The `/printDomain?s=<sessionId>` `GET` request allows a developer to obtain data model description. The service returns a simple HTML, which contains basic data types list and description of all meta-model entities, their attributes and views defined for entities.

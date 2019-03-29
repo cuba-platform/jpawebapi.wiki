@@ -1,4 +1,4 @@
-[Service](https://doc.cuba-platform.com/manual-latest/services.html) methods available for API calls are listed in a configuration file. The name of the file is defined by the cuba.restServicesConfig property.
+[Service](https://doc.cuba-platform.com/manual-latest/services.html) methods available for API calls are listed in a configuration file. The name of the file is defined by the `cuba.restServicesConfig` property.
 
 A sample JPA Web API services configuration file:
 
@@ -11,7 +11,7 @@ A sample JPA Web API services configuration file:
 </services>
 ```
 
-Service method call can be performed both by GET and POST requests. Additionally, POST requests allow passing entities or entity collections to the invoked method.
+Service method call can be performed both by `GET` and `POST` requests. Additionally, `POST` requests allow passing entities or entity collections to the invoked method.
 
 ### Service Call by GET Request
 
@@ -38,7 +38,7 @@ Request format:
 
 Where **s** - the current session identifier.
 
-JSON or XML with the description of the method call is passed in the request body.
+`JSON` or `XML` with the description of the method call is passed in the request body.
 
 ### JSON format
 
@@ -116,16 +116,15 @@ The `Content-Type` header value is `text/xml`.
 
 The main elements of the passed document are:
 
-- service - the name of the service called.
-- method - the name of the method invoked.
-- param - the value of the parameter method or the parameter type. The name of the parameter (name attribute) must have the format param0 .. paramN or param0_type .. paramN_type.
+- `service` - the name of the service called.
+- `method` - the name of the method invoked.
+- `param` - the value of the parameter method or the parameter type. The name of the parameter (name attribute) must have the format param0 .. paramN or param0_type .. paramN_type.
 
 If a service has a single method with the specified name and number of parameters, explicit parameter type definition is not required. In other cases, parameter types must be specified.
 
-<param> element may contain both plain text (for setting primitive type values) and nested <instance> elements for entities or <instances> for entity collections.
+`<param>` element may contain both plain text (for setting primitive type values) and nested `<instance>` elements for entities or `<instances>` for entity collections.
 
-The XSD of the request is available at http://schemas.haulmont.com/cuba/6.10/restapi-service-v2.xsd.
-
+The `XSD` of the request is available at [http://schemas.haulmont.com/cuba/6.10/restapi-service-v2.xsd](http://schemas.haulmont.com/cuba/6.10/restapi-service-v2.xsd).
 
 ### Supported Service Method Parameter Types
 
@@ -140,7 +139,7 @@ The XSD of the request is available at http://schemas.haulmont.com/cuba/6.10/res
 
 ### Service Call Result
 
-The result may be in JSON or XML, depending on the method call declaration. Currently, methods can return primitive data types, entities and entity collections.
+The result may be in `JSON` or `XML`, depending on the method call declaration. Currently, methods can return primitive data types, entities and entity collections.
 
 #### Example of a JSON result
 
@@ -183,4 +182,4 @@ Entity:
 </result>
 ```
 
-The XSD of the result is available at http://schemas.haulmont.com/cuba/6.10/restapi-service-v2.xsd.
+The `XSD` of the result is available at [http://schemas.haulmont.com/cuba/6.10/restapi-service-v2.xsd](http://schemas.haulmont.com/cuba/6.10/restapi-service-v2.xsd).

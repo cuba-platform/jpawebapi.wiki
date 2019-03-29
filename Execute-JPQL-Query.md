@@ -12,7 +12,7 @@ To execute a query, the `{host:port}/app-portal/api/query.<format>` `GET` reques
 
 - **first** (optional) − number of the first row of resulting dataset (similar to JPA `setFirstResult`).
 
-**format** specifies the format of obtaining the result. It takes two values: ``xml`` or ``json``.
+**format** specifies the format of obtaining the result. It takes two values: `xml` or `json`.
 
 Examples:
 
@@ -32,9 +32,9 @@ http://localhost:8080/app-portal/api/query.json?e=sales$Customer&q=select+c+from
 
 Specifying parameter type is optional, however it allows you to avoid parsing errors if the system cannot determine the type automatically. Normally, the type should be specified only for string parameters, which for some reason have a more specific format types (dates, numbers, UUID), but must be interpreted as strings. The list of available types can be found in meta-model description (**Help > Data Model**) or by obtaining the HTML-description of the model.
 
-A query can also be executed using POST request to the `{host:port}/app-portal/api/query.<format>?s=<sessionId>` URL, where `<sessionId>` is the identifier of the current session. In this case, the query and its parameters are passed in the request body as follows.
+A query can also be executed using `POST` request to the `{host:port}/app-portal/api/query.<format>?s=<sessionId>` URL, where `<sessionId>` is the identifier of the current session. In this case, the query and its parameters are passed in the request body as follows.
 
-Example POST request of JSON format, the `Content-Type` header must be set to `application/json`:
+Example `POST` request of `JSON` format, the `Content-Type` header must be set to `application/json`:
 
 ```
 http://localhost:8080/app-portal/api/query.json?s=748e5d3f-1eaf-4b38-bf9d-8d838587367d
@@ -56,7 +56,7 @@ The request body:
 }
 ```
 
-Example POST request of XML format, the `Content-Type` header must be set to `text/xml`:
+Example `POST` request of `XML` format, the `Content-Type` header must be set to `text/xml`:
 
 ```
 http://localhost:8080/app-portal/api/query.xml?s=748e5d3f-1eaf-4b38-bf9d-8d838587367d

@@ -91,7 +91,7 @@ The `commitInstances` array contains created and modified entities.
 
 - Next, attribute names and values for created or modified entity should be provided in the list of elements, separated by commas.
 
-If any attribute should be set to null while editing the entity, you must specify the view that includes this attribute, in the identifier. For example:
+If any attribute should be set to `null` while editing the entity, you must specify the view that includes this attribute, in the identifier. For example:
 
 ```JSON
 {
@@ -107,11 +107,11 @@ If any attribute should be set to null while editing the entity, you must specif
 
 Here, the `customer-edit` view must contain the channel attribute, otherwise the value will not change.
 
-- The removeInstances array contains removed entities. When removing an entity, you must specify the value of the id field. Before deletion, merge() will be executed for the provided object, which enables checking if the version of the removed object has changed.
+- The `removeInstances` array contains removed entities. When removing an entity, you must specify the value of the id field. Before deletion, `merge()` will be executed for the provided object, which enables checking if the version of the removed object has changed.
 
-- The softDeletion field controls soft deletion mode.
+- The `softDeletion` field controls soft deletion mode.
 
-The function is called by a POST request to `{host:port}/app-portal/api/commit?s=<sessionId>`. JSON is passed in the request body. The function returns a JSON objects array. For example, the following JSON objects array will be returned when the email field of the Customer entity is changed:
+The function is called by a `POST` request to `{host:port}/app-portal/api/commit?s=<sessionId>`. `JSON` is passed in the request body. The function returns a `JSON` objects array. For example, the following `JSON` objects array will be returned when the email field of the `Customer` entity is changed:
 
 ```JSON
 [
@@ -133,7 +133,7 @@ The function is called by a POST request to `{host:port}/app-portal/api/commit?s
 
 `text/xml` should be used as the value of `Content-Type` header.
 
-XML format example:
+`XML` format example:
 
 ```XML
 <CommitRequest>
@@ -152,9 +152,9 @@ XML format example:
 </CommitRequest>
 ```
 
-XML document fields semantics is defined in `http://schemas.haulmont.com/cuba/6.10/restapi-commit-v2.xsd` scheme.
+`XML` document fields semantics is defined in `http://schemas.haulmont.com/cuba/6.10/restapi-commit-v2.xsd` scheme.
 
-In case of an XML request, fields are set to null with the help of the null="true" attribute. In addition to that, the identifier must contain the view, which contains the attribute. For example:
+In case of an `XML` request, fields are set to `null` with the help of the `null="true"` attribute. In addition to that, the identifier must contain the view, which contains the attribute. For example:
 
 ```XML
 <CommitRequest>
@@ -167,7 +167,7 @@ In case of an XML request, fields are set to null with the help of the null="tru
 </CommitRequest>
 ```
 
-The function is called with a POST request to `{host:port}/app-portal/api/commit?s=<sessionId>`. XML is passed in the request body. The request returns array of XML objects similar to the one below:
+The function is called with a `POST` request to `{host:port}/app-portal/api/commit?s=<sessionId>`. `XML` is passed in the request body. The request returns array of `XML` objects similar to the one below:
 
 ```XML
 <instances>

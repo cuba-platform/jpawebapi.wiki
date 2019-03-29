@@ -6,6 +6,7 @@ If the JPA Web API is included in the **web** module then modify the `web-spring
 
 ```XML
 <mvc:cors>
-    <mvc:mapping path="/api/**" allowed-origins="http://host1, http://host2"/>
+    <mvc:mapping path="/api/**" 
+                 allowed-origins="http://host1, http://host2"/>
 </mvc:cors>
 ```

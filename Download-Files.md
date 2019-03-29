@@ -1,4 +1,4 @@
-To download a file from [FileStorage](https://doc.cuba-platform.com/manual-latest/file_storage.html), use the GET request `{host:port}/app-portal/api/download` with the following parameters:
+To download a file from [FileStorage](https://doc.cuba-platform.com/manual-latest/file_storage.html), use the `GET` request `{host:port}/app-portal/api/download` with the following parameters:
 
 - **f** − the ID of the corresponding FileDescriptor instance.
 - **s** − current session ID.

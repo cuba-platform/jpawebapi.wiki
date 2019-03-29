@@ -4,11 +4,10 @@ If you use JPA Web API in **web** module, the URL should start with `{host:port}
 
 All functions require an authenticated user session, which means that you must perform the login first and then pass the resulting session identifier to subsequent requests.
 
-
  * [Login](https://github.com/cuba-platform/jpawebapi/wiki/Login)
  * [Logout](https://github.com/cuba-platform/jpawebapi/wiki/Logout)
  * [Load Persistent Object From DB by Identifier](https://github.com/cuba-platform/jpawebapi/wiki/Get-Persisten-Object-by-Id)
- * [Execute JOQL Queries](https://github.com/cuba-platform/jpawebapi/wiki/Execute-JPQL-Query)
+ * [Execute JPQL Queries](https://github.com/cuba-platform/jpawebapi/wiki/Execute-JPQL-Query)
  * [Create, Update, Delete Instances](https://github.com/cuba-platform/jpawebapi/wiki/CRUD-Instances)
  * [Upload Files](https://github.com/cuba-platform/jpawebapi/wiki/Upload-Files)
  * [Download Files](https://github.com/cuba-platform/jpawebapi/wiki/Download-Files)
