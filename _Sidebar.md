@@ -4,7 +4,7 @@
 * [Describing Functions](https://github.com/cuba-platform/jpawebapi/wiki/Describing-Functions)
     * [Login](https://github.com/cuba-platform/jpawebapi/wiki/Login)
     * [Logout](https://github.com/cuba-platform/jpawebapi/wiki/Logout)
-    * [Load Persistent Object From DB by Identifier](https://github.com/cuba-platform/jpawebapi/wiki/Get-Persisten-Object-by-Id)
+    * [Load Persistent Object From DB by Identifier](https://github.com/cuba-platform/jpawebapi/wiki/Get-Persistent-Object-by-Id)
     * [Execute JPQL Queries](https://github.com/cuba-platform/jpawebapi/wiki/Execute-JPQL-Query)
     * [Create, Update, Delete Instances](https://github.com/cuba-platform/jpawebapi/wiki/CRUD-Instances)
     * [Upload Files](https://github.com/cuba-platform/jpawebapi/wiki/Upload-Files)
