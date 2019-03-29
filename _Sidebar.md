@@ -1,3 +1,4 @@
+* [Home](https://github.com/cuba-platform/jpawebapi/wiki)
 * [CORS Settings](https://github.com/cuba-platform/jpawebapi/wiki/CORS-Settings)
 * [Including in a Project](https://github.com/cuba-platform/jpawebapi/wiki/Including-in-a-Project)
 * [Describing Functions](https://github.com/cuba-platform/jpawebapi/wiki/Describing-Functions)
