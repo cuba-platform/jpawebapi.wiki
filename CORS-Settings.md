@@ -1,4 +1,4 @@
-By default, all CORS requests to the REST API are allowed. To restrict the origins list you can define a global CORS configuration in the Spring configuration file. 
+By default, all CORS requests to the REST API are allowed. To restrict the origins list you can define the `cuba.rest.allowedOrigins` application property.
 
 If the JPA Web API is attached to the **portal** module then modify the `portal-dispatcher-spring.xml`. 
 
